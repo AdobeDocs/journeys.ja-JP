@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toDateTimeOnly
 description: toDateTime 関数について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '60'
+source-wordcount: '61'
 ht-degree: 100%
 ---
 # toDateTimeOnly{#toDateTimeOnly}
@@ -39,7 +40,7 @@ ht-degree: 100%
 
 | パラメーター | タイプ |
 |-----------|------------------|
-| ISO-8601 形式つまり「YYYY-MM-DD」形式（XDM 日付形式）の日時 | 文字列 |
+| ISO-8601 形式または &quot;YYYY-MM-DD&quot; 形式（XDM 日付形式）の日時 | 文字列 |
 | 日時 | 日時 |
 
 ## シグネチャと戻り値のタイプ

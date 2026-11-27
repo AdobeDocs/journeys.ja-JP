@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: 高度なユースケースについて
-description: ジャーニーの高度なユースケースの詳細を説明します
+description: ジャーニーの高度なユースケースについて詳しく説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '482'
+source-wordcount: '483'
 ht-degree: 100%
 ---
 # 高度なユースケースについて{#concept_vzy_ncy_w2b}
@@ -42,7 +43,7 @@ Marlton というホテルブランドの例を見てみましょう。 彼ら�
 >
 >このユースケースでは、Adobe Campaign Standard を使用してメッセージを送信します。
 
-このユースケースでは、ユーザーが特定のビーコンの近くを歩いたときに、リアルタイムでパーソナライズされたメッセージを送信する方法を見ていきます。
+このユースケースでは、顧客が特定のビーコンの近くを歩いたときに、リアルタイムでパーソナライズされたメッセージを送信する方法を見ていきます。
 
 まず、ユーザーが Marlton ホテルに入ったらすぐにメッセージを送信します。 メッセージは、この 24 時間以内にメッセージが送信されていない場合に限って送信します。
 

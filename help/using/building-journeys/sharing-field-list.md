@@ -1,18 +1,17 @@
 ---
 title: ステップイベントフィールドのリスト
 description: ステップイベントフィールドのリスト
+badge: label="レガシー" type="Informative"
 feature: Journeys
 topic: Content Management
 role: User
 level: Intermediate
 exl-id: b7568080-b88c-415c-9d3f-cc1361664838
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '360'
+source-wordcount: '361'
 ht-degree: 100%
-
 ---
-
 # ステップイベントフィールドのリスト {#sharing-field-list}
 
 
@@ -44,7 +43,7 @@ ht-degree: 100%
 | フィールド名 | タイプ | 説明 |
 |---|---|------------|
 | ID | 文字列 | 指定されたジャーニーの識別子 |
-| VersionID | 文字列 | ジャーニーバージョンの ID。 この ID はジャーニーの ID を表します。 |
+| VersionID | 文字列 | ジャーニーバージョンの ID。 この ID はジャーニーの識別情報を表します。 |
 | name | 文字列 | ジャーニーの名前 |
 | description | 文字列 | ジャーニーの説明 |
 | version | 文字列 | バージョン（`major`.`minor` のように表されます） |
@@ -67,7 +66,7 @@ journeyStepEvent の場合、ID に関連するフィールドも追加する必
 | フィールド名 | タイプ | 説明 |
 |---|---|------------|
 | ID | 文字列 | トリガーされたセグメントエクスポートジョブの識別子 |
-| status | 文字列 | セグメントエクスポートジョブのステータス：待機中、開始済み、終了 |
+| status | 文字列 | セグメントエクスポートジョブのステータス：queued、started、finished |
 | exportCountTotal | 整数 | セグメントエクスポートジョブの可能な最大値 |
 | exportCountRealized | 整数 | ジョブを通じてエクスポートされたセグメントの実際の数 |
 | exportCountFailed | 整数 | ジョブを通じたエクスポート中に失敗したセグメントの数 |

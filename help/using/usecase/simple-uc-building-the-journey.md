@@ -2,17 +2,16 @@
 product: adobe campaign
 title: ジャーニーの構築 - シンプル
 description: シンプルなユースケースのジャーニーの構築方法を説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 22bcd7f4-03ee-4e4c-b221-9f14aeadded6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '473'
 ht-degree: 100%
-
 ---
-
 # ジャーニーの構築{#concept_eyw_mcy_w2b}
 
 
@@ -81,8 +80,8 @@ ht-degree: 100%
 
    ![](../assets/journeyuc1_18bis.png)
 
-1. 最終的にテストに合格した後は、右上のドロップダウンメニューからジャーニーを公開できます。
+1. テストで十分な結果が得られたら、右上のドロップダウンメニューからジャーニーを公開できます。
 
    ![](../assets/journeyuc1_18.png)
 
-次回、女性がスパビーコンの近くを歩くと、パーソナライズされた「スパ割引」メールがすぐに届きます。
+次回、女性がスパのビーコンの近くを歩くと、パーソナライズされた「スパ割引」メールがすぐに届きます。

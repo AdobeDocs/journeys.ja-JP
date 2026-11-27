@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Journey Orchestration について
 description: Journey Orchestration について詳しく知る
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '459'
 ht-degree: 100%
 ---
 # [!DNL Journey Orchestration] について{#concept_nd3_mqt_52b}
@@ -45,7 +46,7 @@ ht-degree: 100%
 「データソース設定」タブで、**技術ユーザー**&#x200B;は次の設定をおこないます。
 
 * 条件の作成とパーソナライゼーションを目的として、ジャーニー designer で Adobe Experience Platform から公開される様々なフィールド。
-* ジャーニー designer で使用する追加のカスタムデータソース。 カスタムデータソースとは、[!DNL Journey Orchestration] と、サードパーティのシステムや API を介したサービスとの接続です。 ロイヤルティシステムなどのサードパーティのシステムを接続できます。 サードパーティのサービスには、天気予報 API などがあります。
+* ジャーニーデザイナーで使用する追加のカスタムデータソース。 カスタムデータソースとは、[!DNL Journey Orchestration] と、サードパーティのシステムや API を介したサービスとの接続です。 ロイヤルティシステムなどのサードパーティのシステムを接続できます。 サードパーティのサービスには、天気予報 API などがあります。
 
 ジャーニー designer を使用すると、**ビジネスユーザー**&#x200B;は、エントリイベントのドラッグ＆ドロップ、条件の追加、実行するアクションの指定を容易におこなえます。
 
@@ -55,7 +56,7 @@ ht-degree: 100%
 * イベントペイロードからのデータ
 * データソースからの情報：リアルタイム顧客プロファイルデータソースまたはカスタムデータソース
 
-条件分岐を使用すると、ジャーニーの訪問者を別の方向に送ることができます。
+条件分岐を使用すると、ジャーニー内の人々を別の方向に送ることができます。
 
 アクションアクティビティを使用すると、サードパーティのシステムを介してメッセージを送信できます。 Adobe Campaign Standard を使用している場合は、パーソナライズされたリアルタイムの SMS、プッシュ通知またはメールを送信します。
 

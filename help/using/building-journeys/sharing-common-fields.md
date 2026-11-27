@@ -2,17 +2,16 @@
 product: adobe campaign
 title: journeySteps イベントの共通フィールド
 description: journeySteps イベントの共通フィールド
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5cf8e6b5-2162-4aa3-b071-96ede31948e6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '635'
-ht-degree: 96%
-
+source-wordcount: '636'
+ht-degree: 100%
 ---
-
 # journeySteps イベントの共通フィールド {#sharing-common-fields}
 
 
@@ -24,11 +23,11 @@ ht-degree: 96%
 >_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-この Mixin は、journeyStepEvent と journeyStepProfileEvent が共有します。
+この Mixin は、journeyStepEvent と journeyStepProfileEvent で共有されます。
 
-[!DNL Journey Orchestration] が Adobe Experience Platform に送信する一般的な XDM フィールドです。 共通フィールドは、ジャーニーで処理される各ステップに対して送信されます。 カスタムアクションやカスタムエンリッチメントには、より具体的なフィールドが使用されます。
+[!DNL Journey Orchestration] が Adobe Experience Platform に送信する一般的な XDM フィールドです。 共通フィールドは、ジャーニーで処理される各ステップに対して送信されます。 カスタムアクションやエンリッチメントには、より具体的なフィールドが使用されます。
 
-これらのフィールドの中には、特定の処理パターン（アクション実行、データ取得など）でのみ使用できるものもあります。 イベントのサイズを制限できます。
+イベントのサイズを制限するため、これらのフィールドの一部は、特定の処理パターン（アクションの実行、データの取得など）でのみ使用できます 。
 
 ## エントリ
 
@@ -66,7 +65,7 @@ ht-degree: 96%
 
 ## stepID
 
-現在処理中のステップを表す一意の ID です。
+現在処理中のステップの一意の ID です。
 
 型：文字列
 
@@ -160,13 +159,13 @@ ht-degree: 96%
 
 ## parentTransitionName
 
-インスタンスを処理済みのステップに導いたトランジションの名前。
+インスタンスを処理中のステップに導いたトランジションの名前。
 
 型：文字列
 
 ## inTest
 
-このジャーニーがテストモードになっているかどうかを示します。
+このジャーニーがテストモードかどうかを示します。
 
 型：ブール型
 

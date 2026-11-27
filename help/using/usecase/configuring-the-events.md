@@ -2,6 +2,7 @@
 product: adobe campaign
 title: イベントの設定
 description: ジャーニーの高度なユースケースでイベントを設定する方法を説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '457'
+source-wordcount: '458'
 ht-degree: 100%
 ---
 # イベントの設定 {#concept_sbp_5cy_w2b}
@@ -46,11 +47,11 @@ ht-degree: 100%
 
    ![](../assets/journeyuc2_1.png)
 
-1. 次に、スキーマを選択し、このイベントに必要なペイロードを定義します。 必要なフィールドは、XDM 正規化モデルから選択します。 リアルタイム顧客プロファイルデータベース内の個人を識別するには、Experience Cloud ID が必要です（endUserIDs／_experience／mcid／id）。
+1. 次に、スキーマを選択し、このイベントに対して想定されるペイロードを定義します。 必要なフィールドは、XDM 正規化モデルから選択します。 リアルタイム顧客プロファイルデータベース内の個人を識別するには、Experience Cloud ID が必要です：&quot;endUserIDs > _experience > mcid > id&quot;。
 
    プッシュメッセージを送信するには、登録トークンも必要です（_experience／キャンペーン／メッセージ／プロファイル／pushNotificationTokens／トークン）。
 
-   このイベントに対して ID が自動的に生成されます。 この ID は、「**[!UICONTROL eventID]**」フィールド（_experience／キャンペーン／オーケストレーション／eventID）に格納されています。 イベントをプッシュするシステムでは ID を生成しないため、ペイロードプレビューにある ID を使用する必要があります。 このユースケースでは、この ID を使用してビーコンの場所を識別します。 ユーザーがロビービーコンの近くを歩くたびに、この特定のイベント ID を含むイベントが送信されます。 同じ原則がレストランビーコンのイベントにも当てはまります。 これによってシステムが、イベント送信をトリガーしたビーコンを特定できるようになります。
+   このイベントに対して ID が自動的に生成されます。 この ID は、「**[!UICONTROL eventID]**」フィールド（_experience／キャンペーン／オーケストレーション／eventID）に格納されています。 イベントをプッシュするシステムでは ID を生成せず、ペイロードプレビューにある ID を使用する必要があります。 このユースケースでは、この ID を使用してビーコンの場所を識別します。 人がロビービーコンの近くを歩くたびに、この特定のイベント ID を含むイベントが送信されます。 同じ原則がレストランビーコンのイベントにも当てはまります。 これによってシステムが、イベント送信をトリガーしたビーコンを特定できるようになります。
 
    ![](../assets/journeyuc2_2.png)
 
@@ -72,4 +73,4 @@ ht-degree: 100%
 
    ![](../assets/journeyuc2_5.png)
 
-同様に、「RestaurantBeacon」イベントを作成します。 2 つのビーコンイベントが作成され、ジャーニーで使用できるようになりました。 次に、想定されたペイロードをストリーミング取得 API エンドポイントに送信できるように、モバイルアプリケーションを設定する必要があります。 [このページ](../event/additional-steps-to-send-events-to-journey-orchestration.md)を参照してください。
+同様に、「RestaurantBeacon」イベントを作成します。 2 つのビーコンイベントが作成され、ジャーニーで使用できるようになりました。 次に、想定されたペイロードをストリーミング取り込み API のエンドポイントに送信できるように、モバイルアプリケーションを設定する必要があります。 [このページ](../event/additional-steps-to-send-events-to-journey-orchestration.md)を参照してください。

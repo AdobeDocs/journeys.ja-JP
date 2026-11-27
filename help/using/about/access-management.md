@@ -2,6 +2,7 @@
 product: adobe campaign
 title: アクセス管理
 description: アクセス管理の詳細。
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1009'
+source-wordcount: '1010'
 ht-degree: 89%
 ---
 # アクセス管理{#concept_rfj_wpt_52b}
@@ -48,11 +49,11 @@ ht-degree: 89%
 
 Admin Consoleでは、次のすぐに使用できる製品プロファイルのいずれかをユーザーに割り当てることができます。
 
-* **[!UICONTROL 制限付きアクセスユーザー]**：ジャーニーおよびレポートに対する読み取り専用アクセス権を持つユーザー。 この製品プロファイルには、次の権限が含まれます：
+* **[!UICONTROL 制限付きアクセスユーザー]**：ジャーニーおよびレポートに対する読み取り専用アクセス権を持つユーザー。 この製品プロファイルには、次の権限が含まれます。
   * ジャーニーの読み取り
   * レポートの読み取り
 
-* **[!UICONTROL 管理者]**：ジャーニー、イベント、レポートを管理できる、管理メニューへのアクセス権を持つユーザー。 この製品プロファイルには、次の権限が含まれます：
+* **[!UICONTROL 管理者]**：ジャーニー、イベント、レポートを管理できる、管理メニューへのアクセス権を持つユーザー。 この製品プロファイルには、次の権限が含まれます。
   * ジャーニーの管理
   * ジャーニーの公開
   * イベント、データソース、アクションの管理
@@ -62,7 +63,7 @@ Admin Consoleでは、次のすぐに使用できる製品プロファイルの�
   >
   >Adobe Campaign Standard でトランザクションメッセージ（またはメッセージングテンプレート）の作成、編集、および公開を可能にする製品プロファイルは、**[!UICONTROL 管理者]**&#x200B;のみです。 この製品プロファイルは、Adobe Campaign Standardを使用してジャーニーでメッセージを送信する場合に必要です。 Admin Consoleでは名前を変更しないでください。
 
-* **[!UICONTROL 標準ユーザー]**：ジャーニー管理などの基本的なアクセス権を持つユーザー。 この製品プロファイルには、次の権限が含まれます：
+* **[!UICONTROL 標準ユーザー]**：ジャーニー管理などの基本的なアクセス権を持つユーザー。 この製品プロファイルには、次の権限が含まれます。
   * ジャーニーの管理
   * ジャーニーの公開
   * レポートを管理
@@ -139,7 +140,7 @@ Admin Consoleでは、次のすぐに使用できる製品プロファイルの�
 
    ![](../assets/do-not-localize/user_management.png)
 
-1. 新しいユーザーをリンクする製品プロファイルを選択します。
+1. 新しいユーザーがリンクされる製品プロファイルを選択します。
 
    ![](../assets/do-not-localize/user_management_2.png)
 
@@ -163,4 +164,4 @@ Admin Consoleでは、次のすぐに使用できる製品プロファイルの�
 [!DNL Journey Orchestration] には、任意の組織用に作成された Adobe Experience Platform サンドボックスが反映されます。
 Adobe Experience Platform サンドボックスは、Adobe Experience Platform インスタンスから作成またはリセットできます。 詳細な手順については、[サンドボックスユーザーガイド](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/user-guide.html?lang=ja)を参照してください。
 
-画面の左上に、サンドボックス切り替えコントロールがあります。 サンドボックスを切り替えるには、切り替えボタンで現在アクティブなサンドボックスをクリックし、ドロップダウンリストから別のサンドボックスを選択します。
+画面の左上に、サンドボックス切り替えコントロールがあります。 サンドボックスを切り替えるには、切り替えコントロールで現在アクティブなサンドボックスをクリックし、ドロップダウンリストから別のサンドボックスを選択します。

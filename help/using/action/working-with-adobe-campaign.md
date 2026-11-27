@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Adobe Campaignの操作
 description: Adobe Campaignのアクションについて詳しく見る
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '377'
+source-wordcount: '378'
 ht-degree: 48%
 ---
 # Adobe Campaign Standard の使用 {#using_adobe_campaign_standard}
@@ -34,7 +35,7 @@ ht-degree: 48%
 >_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-Adobe Campaign Standard のトランザクションメッセージ機能を使用して、メール、プッシュ通知、SMS を送信できます。
+Adobe Campaign Standard のトランザクションメッセージング機能を使用して、メール、プッシュ通知、SMS を送信できます。
 
 [!DNL Journey Orchestration]には、Adobe Campaign Standardへの接続を許可する、すぐに使用できるアクションが付属しています。
 

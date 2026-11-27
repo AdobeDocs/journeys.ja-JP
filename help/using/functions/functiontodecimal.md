@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toDecimal
 description: toDecimal 関数について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '76'
-ht-degree: 89%
+source-wordcount: '77'
+ht-degree: 100%
 ---
 # toDecimal {#toDecimal}
 
@@ -42,7 +43,7 @@ ht-degree: 89%
 | 文字列 | 文字列値を小数に変換します |
 | 日時 | 日付をミリ秒数（エポックミリ秒）に変換します |
 | ブール値 | ブール値を true の場合は 1 に、false の場合は 0 に変換します |
-| 整数 | 10進数に変換します（例：1は1.0になります）。 |
+| 整数 | 小数に変換します（例：1 は 1.0 になります） |
 
 ## シグネチャと戻り値のタイプ
 

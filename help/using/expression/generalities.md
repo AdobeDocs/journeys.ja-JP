@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 一般規則
 description: 高度な式の一般規則について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '278'
+source-wordcount: '279'
 ht-degree: 100%
 ---
 # 一般規則 {#concept_rcy_qj5_dgb}
@@ -38,7 +39,7 @@ ht-degree: 100%
 
 括弧を使用すると、複雑な式が読みやすくなります。 _(&lt;expression>)_ は _&lt;expression>_&#x200B;と同等です。 括弧を使用して、評価順序と結合規則を定義することもできます。
 
-式は左から右に評価されます。 演算子の結合規則を適用する必要があります。乗算と除算は、加算と減算よりも優先されます。 特定の順序を強制するには、括弧を追加して演算を区切る必要があります。 例：
+式は左から右に評価されます。 算術演算子の結合規則を適用する必要があります。乗算と除算は、加算と減算よりも優先されます。 特定の順序を強制するには、括弧を追加して演算を区切る必要があります。 例：
 
 <!--```5 + 2 * 10 = 25, and (5 + 2) * 10 = 70```-->
 
@@ -52,8 +53,8 @@ ht-degree: 100%
 大文字と小文字の区別に関する様々なルールを次に示します。
 
 * すべての演算子（and、or など）は 小文字で書き込む必要があります。 例： _`<expression1>`and`<expression2>`_ は有効な式であるのに対して、_`<expression1>`AND`<expression2>`_ は有効な式ではありません。
-* すべての関数名では大文字と小文字が区別されます。 例： _inSegment()_ は有効なのに対して、_INSEGMENT()_ 関数は有効ではありません。
-* フィールド参照と定数値は、大文字と小文字が区別されます。（演算子や関数とは異なり）これらは言語のビルトインの要素ではなく、エンドユーザーが作成します。
+* すべての関数名では大文字と小文字を区別します。 例： _inSegment()_ は有効なのに対して、_INSEGMENT()_ 関数は有効ではありません。
+* フィールド参照と定数値は、大文字と小文字を区別します。（演算子や関数とは異なり）これらは言語のビルトインの要素ではなく、エンドユーザーが作成します。
 
 ## 式の戻り値のタイプ{#section_gyc_435_53b}
 

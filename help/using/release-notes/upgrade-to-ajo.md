@@ -6,9 +6,10 @@ exl-id: 887fd3bb-bcd3-4a6d-9817-43049c51ecba
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="レガシー" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '773'
 ht-degree: 95%
 ---
 # Journey Orchestration 環境を Adobe Journey Optimizer にアップグレード{#ugrade-ajo}
@@ -19,7 +20,7 @@ Adobe Journey Optimizerは、Adobe Experience Platform上に構築された俊�
 
 ## Journey Orchestration とは
 
-Journey Orchestration は、Adobe Experience Platform 上に構築されたサービスで、以前の行動と好みに基づいて、顧客ごとに個別のジャーニーをカスタマイズできます。 Journey Orchestration は、Journey Optimizer の前身であるアプリケーションです。
+Journey Orchestration は、Adobe Experience Platform 上に構築されたサービスで、以前の行動と嗜好に基づいて、顧客ごとに個別のジャーニーをカスタマイズできます。 Journey Orchestration は、Journey Optimizer の前身であるアプリケーションです。
 
 ## Adobe Journey Optimizer に移行すべき理由
 
@@ -87,7 +88,7 @@ Experience Platform の機能を備えた&#x200B;**合理化されたインタ�
 
 はい、正常です。 アップグレード後の数日間、Journey Orchestration の項目が表示される場合があります。 Journey Optimizer を使用してください。
 
-### 現在、Adobe Campaign Standard で Journey Orchestration を使用するとどうなりますか？
+### 今日私が、Adobe Campaign Standard で Journey Orchestration を使用するとどうなりますか？
 
 Adobe Journey Optimizer に移行すると、Adobe Journey Optimizer でカスタマージャーニーを設計し、Adobe Campaign Standard で配信を送信することで、ジャーニーと Adobe Campaign Standard の統合を引き続き使用できます。
 

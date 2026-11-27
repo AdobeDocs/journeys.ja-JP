@@ -1,27 +1,26 @@
 ---
 product: adobe campaign
 title: オーケストレーションアクティビティについて
-description: オーケストレーションアクティビティについて学ぶ
+description: オーケストレーションアクティビティについてさらに詳しく
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 3c2de723-d990-43f5-b39d-2348de62bbcc
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '77'
-ht-degree: 37%
-
+source-wordcount: '87'
+ht-degree: 95%
 ---
-
 # オーケストレーションアクティビティについて {#concept_ksq_2rt_52b}
 
 
 >[!CAUTION]
 >
->**Adobe Journey Optimizerをお探しですか** Journey Optimizerのドキュメントについては、[&#x200B; こちら &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/ajo-home){target="_blank"} をクリックしてください。
+>**Adobe Journey Optimizer をお探しですか**？ Journey Optimizer のドキュメントについて詳しくは、[こちら](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/ajo-home){target="_blank"}をクリックしてください。
 >
 >
->_このドキュメントでは、Journey Optimizerに置き換えられた従来のJourney Orchestration マテリアルについて説明します。 Journey OrchestrationやJourney Optimizerへのアクセスに関するご質問は、アカウントチームにお問い合わせください。_
+>_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
 画面左側にあるパレットで、次のオーケストレーションアクティビティを使用できます。

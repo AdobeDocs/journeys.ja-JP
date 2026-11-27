@@ -2,17 +2,16 @@
 product: adobe campaign
 title: ジャーニーステップ共有の概要
 description: ジャーニーステップ共有の概要
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 95ca5fdb-38b7-47a0-b1a9-b1b26bf8e5f5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '547'
+source-wordcount: '548'
 ht-degree: 76%
-
 ---
-
 # ジャーニーステップ共有の概要{#sharing-overview}
 
 

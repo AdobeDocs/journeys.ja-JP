@@ -2,6 +2,7 @@
 product: adobe campaign
 title: ドキュメントの更新
 description: ドキュメントの更新について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1012'
+source-wordcount: '1013'
 ht-degree: 100%
 ---
 # ドキュメントの更新

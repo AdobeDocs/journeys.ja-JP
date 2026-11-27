@@ -2,6 +2,7 @@
 product: adobe campaign
 title: sort
 description: sort 関数について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '131'
+source-wordcount: '132'
 ht-degree: 100%
 ---
 # sort {#sort}
@@ -40,7 +41,7 @@ ht-degree: 100%
 | パラメーター | タイプ | 説明 |
 |-----------|------------------|------------------|
 | listToSort | listString、listBoolean、listInteger、listDecimal、listDuration、listDateTime、listDateTimeOnly、listDateOnly、listObject のいずれか | 並べ替えるリスト。 listObject の場合は、フィールド参照にする必要があります。 |
-| keyAttributeName | 文字列 | このパラメーターは listObject に対してのみ使用します。 指定されたリストのオブジェクト内の属性名は、並べ替えのキーとして使用されます。 |
+| keyAttributeName | 文字列 | このパラメーターは listObject 専用です。 指定されたリストのオブジェクト内の属性名は、並べ替えのキーとして使用されます。 |
 | sortingOrder | ブール値 | 昇順（true）または降順（false） |
 
 ## シグネチャと戻り値のタイプ

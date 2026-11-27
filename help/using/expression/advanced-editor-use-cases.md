@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 高度な式エディターの使用
 description: 高度な式の作成方法について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '555'
 ht-degree: 100%
 ---
 # 高度な式の例
@@ -93,7 +94,7 @@ ht-degree: 100%
 
 **次に、商品の在庫があるかどうかを確認する式を作成します**
 
-* Inventory で、この式は製品の数量フィールドを検索し、その値が 0 より大きいことを指定します。
+* 在庫では、この式は製品の数量フィールドを検索し、その値が 0 より大きいことを指定します。
 
 `#{Inventory.fieldgroup3.quantity} > 0`
 
@@ -115,7 +116,7 @@ ht-degree: 100%
                       .SKU}
   ```
 
-そこから、商品がストアにない場合のために別のパスをジャーニーに追加し、エンゲージメントオファーの通知を送信することができます。 メッセージを適切に設定し、パーソナライゼーションデータを使用してメッセージのターゲットを強化します。
+そこから、商品が在庫切れの場合のために別のパスをジャーニーに追加し、エンゲージメントオファーの通知を送信することができます。 メッセージを適切に設定し、パーソナライゼーションデータを使用してメッセージのターゲットを強化します。
 
 ## 高度な式エディターを使用した文字列操作の例
 

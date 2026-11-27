@@ -2,6 +2,7 @@
 product: adobe campaign
 title: フィールドグループ
 description: フィールドグループについて
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '513'
+source-wordcount: '514'
 ht-degree: 95%
 ---
 # フィールドグループ {#concept_ntl_ypt_52b}
@@ -58,7 +59,7 @@ ht-degree: 95%
 
 ドラフトやライブジャーニーで使用されていないフィールドグループに対しては、フィールドの追加や削除を行うことができます。
 
-1 つ以上のドラフトまたはライブジャーニーで使用されているフィールドグループからは、フィールドを追加できても、削除することはできません。 これにより、ジャーニーが中断するのを回避します。
+1 つ以上のドラフトまたはライブジャーニーで使用されているフィールドグループには、フィールドを追加できますが、削除することはできません。 これにより、ジャーニーが中断するのを回避します。
 
 1 つ以上のジャーニーで使用されているフィールドグループからフィールドを削除するには、次の手順に従います。 例えば、「フィールドグループ A」という名前のフィールドグループがあるとします。
 

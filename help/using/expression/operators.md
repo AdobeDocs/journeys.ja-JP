@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 演算子
 description: 高度な式で使用できる演算子について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '514'
+source-wordcount: '515'
 ht-degree: 100%
 ---
 # 演算子 {#concept_wd5_pj5_dgb}
@@ -461,7 +462,7 @@ null は、式に評価値がないことを意味します。
 
 2 つの式を連結します。
 
-一方の式は、連結される文字列である必要があります。
+一方の式は、連結文字列である必要があります。
 
 例：
 

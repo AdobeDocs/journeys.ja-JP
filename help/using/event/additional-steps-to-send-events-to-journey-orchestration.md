@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Journey Orchestrationにイベントを送信する追加の手順
 description: Journey Orchestrationにイベントを送信する手順について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '384'
+source-wordcount: '385'
 ht-degree: 87%
 ---
 # イベントを[!DNL Journey Orchestration]に送信するための追加の手順 {#concept_xrz_n1q_y2b}
@@ -46,13 +47,13 @@ ht-degree: 87%
 
 次に、コピーしたペイロードを使用してイベントをストリーミング取得 API にプッシュするデータシステムを設定する必要があります。
 
-1. ストリーミング取得 API URL（インレットと呼びます) に対する POST API 呼び出しを設定します。
+1. ストリーミング取り込み API URL（インレットと呼びます）に対する POST API 呼び出しを設定します。
 1. ストリーミング取得 API への API 呼び出しの本文（&quot;data section&quot;）で、[!DNL Journey Orchestration] からコピーしたペイロードを使用します。 以下に例を示します
 1. ペイロードに存在するすべての変数を取得する場所を決定します。 例：イベントがアドレスを伝えることになっている場合、貼り付けられたペイロードには &quot;address&quot;: &quot;string&quot; と表示されます。 &quot;string&quot; は、正しい値（メッセージを送信する相手のメール）を自動的に入力する変数に置き換える必要があります。 ペイロードプレビューの&#x200B;**[!UICONTROL ヘッダー]**&#x200B;セクションでは、作業を容易にするために多くの値が自動的に入力されます。
 1. 本文タイプとして &quot;application/json&quot; を選択します。
 1. &quot;x-gw-ims-org-id&quot; キーを使用して、ヘッダーに IMS 組織 ID を渡します。 値には、IMS 組織 ID（&quot;XXX@AdobeOrg&quot;）を使用します。
 
-以下にストリーミング取得 API イベントの例を示します。
+以下にストリーミング取り込み API イベントの例を示します。
 
 ```
 {

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Adobe Campaignのアクションの使用
 description: Adobe Campaignのアクションについて詳しく見る
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: b2e5c333-d0d8-4fe1-a6b8-5f2e6b3624a4
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1017'
+source-wordcount: '1018'
 ht-degree: 87%
-
 ---
-
 # Adobe Campaign Standard の使用 {#using_campaign_action}
 
 
@@ -31,7 +30,7 @@ Adobe Campaign Standardを使用している場合は、次のすぐに使用で
 >
 >その場合、ビルトインのアクションを設定する必要があります。 [このページ](../action/working-with-adobe-campaign.md)を参照してください。
 
-これらのチャネルごとに、Adobe Campaign Standard トランザクションメッセージ&#x200B;**テンプレート**&#x200B;を選択します。 実際、[!DNL Journey Orchestration]はメッセージ送信ソリューションではありません。 ビルトインのメール、SMS およびプッシュチャネルの場合、メッセージ送信の実行にはトランザクションメッセージを使用します。 つまり、ジャーニーで特定のメッセージテンプレートを使用する場合は、Adobe Campaign Standard で公開する必要があります。 この機能の使用方法を学ぶには、[このページ](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=ja)を参照してください。
+これらのチャネルごとに、Adobe Campaign Standard トランザクションメッセージ&#x200B;**テンプレート**&#x200B;を選択します。 実際、[!DNL Journey Orchestration]はメッセージ送信ソリューションではありません。 ビルトインのメール、SMS およびプッシュチャネルの場合、メッセージ送信の実行にはトランザクションメッセージングを使用します。 つまり、ジャーニーで特定のメッセージテンプレートを使用する場合は、Adobe Campaign Standard で公開する必要があります。 この機能の使用方法を学ぶには、[このページ](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=ja)を参照してください。
 
 >[!NOTE]
 >
@@ -39,7 +38,7 @@ Adobe Campaign Standardを使用している場合は、次のすぐに使用で
 
 ![](../assets/journey59.png)
 
-イベント（リアルタイムとも呼ばれます）またはプロファイルトランザクションメッセージテンプレートを使用できます。
+イベント（リアルタイムとも呼ばれます）またはプロファイルトランザクションメッセージングテンプレートを使用できます。
 
 >[!NOTE]
 >
@@ -61,7 +60,7 @@ Adobe Campaign Standardを使用している場合は、次のすぐに使用で
 
 **[!UICONTROL アドレス]**&#x200B;および&#x200B;**[!UICONTROL パーソナライゼーションデータ]**&#x200B;の 2 つのカテゴリを使用できます。
 
-インターフェイスを使用し、**[!UICONTROL アドレス]**&#x200B;または&#x200B;**[!UICONTROL パーソナライゼーションデータ]**&#x200B;をどこで取得するかを容易に定義できます。 イベントや使用可能なデータソースのフィールドを参照できます。 高度な式エディターは、パラメーターを渡し、操作の実行を必要とするデータソースの使用など、より高度な用途にも使用することができます。 [このページ](../expression/expressionadvanced.md)を参照してください。
+インターフェイスを使用し、**[!UICONTROL アドレス]**&#x200B;または&#x200B;**[!UICONTROL パーソナライゼーションデータ]**&#x200B;をどこで取得するかを容易に定義できます。 イベントや使用可能なデータソースのフィールドを参照できます。 高度な式エディターは、パラメーターを渡す必要があるデータソースの使用や操作の実行など、より高度なユースケースにも使用することができます。 [このページ](../expression/expressionadvanced.md)を参照してください。
 
 **[!UICONTROL アドレス]**
 
@@ -77,7 +76,7 @@ Adobe Campaign Standardを使用している場合は、次のすぐに使用で
 
 >[!NOTE]
 >
->パーソナライゼーションデータでコレクションを渡すことはできません。 トランザクションメールまたは SMS でコレクションが必要な場合は、機能しません。 また、パーソナライゼーションデータは想定される形式（例：文字列、10 進数など）があります。 想定される形式に従うように注意する必要があります。
+>パーソナライゼーションデータでコレクションを渡すことはできません。 トランザクションメールまたは SMS がコレクションを想定している場合は、機能しません。 また、パーソナライゼーションデータには想定される形式（例：文字列、10 進数など）があります。 想定される形式に従うように注意する必要があります。
 
 これらは、Adobe Campaign Standard メッセージで想定されるフィールドです。 これらのフィールドを使用して、メッセージのパーソナライズ、条件付き書式設定の適用、特定のメッセージバリアントの選択を行うことができます。
 
@@ -111,6 +110,6 @@ Adobe Campaign Standardを使用している場合は、次のすぐに使用で
 
 >[!NOTE]
 >
->パーソナライゼーションデータでコレクションを渡すことはできません。 トランザクションプッシュでコレクションが必要な場合は、機能しません。 また、パーソナライゼーションデータは想定される形式（例：文字列、10 進数など）があります。 想定される形式に従うように注意する必要があります。
+>パーソナライゼーションデータでコレクションを渡すことはできません。 トランザクションプッシュがコレクションを想定している場合は、機能しません。 また、パーソナライゼーションデータは想定される形式（例：文字列、10 進数など）があります。 想定される形式に従うように注意する必要があります。
 
 これらは、Adobe Campaign Standard メッセージで使用されるトランザクションテンプレートで想定されるフィールドです。 これらのフィールドを使用して、メッセージをパーソナライズしたり、条件付き書式を適用したり、特定のメッセージバリアントを選択したりできます。

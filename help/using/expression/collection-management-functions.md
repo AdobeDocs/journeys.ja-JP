@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: コレクション管理関数
-description: コレクション管理関数のデータタイプについて説明します
+description: コレクション管理関数のデータタイプについて
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '626'
+source-wordcount: '627'
 ht-degree: 95%
 ---
 # コレクション管理関数 {#collection-management-functions}

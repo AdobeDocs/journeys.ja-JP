@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Campaign v7/v8統合について
 description: Campaign v7/v8統合について詳しく見る
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '507'
 ht-degree: 94%
 ---
 # Adobe Campaign v7／v8 の使用 {#integrating-with-adobe-campaign-classic}
@@ -44,11 +45,11 @@ Journey Orchestration インスタンスと Campaign インスタンスの接続
 
 ## 重要な注意事項
 
-* メッセージのスロットルはありません。 Campaign の現行の SLA に基づいて、送信できるメッセージの数を 1 時間あたり 50,000 件にキャップしています。 この理由により、Journey Orchestration は単一の使用例（セグメントではなく個々のイベント）でのみ使用してください。
+* メッセージのスロットルはありません。 Campaign の現行の SLA に基づいて、送信できるメッセージの数を 1 時間あたり 50,000 件にキャップしています。 この理由により、Journey Orchestration は単一のユースケース（セグメントではなく個々のイベント）でのみ使用してください。
 
 * 使用するテンプレートごとに、1 つのアクションをキャンバス上に設定する必要があります。 Adobe Campaignから使用するテンプレートごとに、Journey Orchestrationで1つのアクションを設定する必要があります。
 
-* この統合にホストしている専用の Message Center インスタンスを使用して、実行中の 他の Campaign 操作に影響を与えないようにすることをお勧めします。 マーケティングサーバーはホスト型でもオンプレミス型でも構いません。 必要なビルドは、リリース候補 21.1 以降です。
+* この統合用にホストされている専用の Message Center インスタンスを使用して、実行中の他の Campaign 操作に影響を与えないようにすることをお勧めします。 マーケティングサーバーはホスト型でもオンプレミス型でも構いません。 必要なビルドは、リリース候補 21.1 以降です。
 
 * ペイロード、または Campaign メッセージが正しいかどうかは検証されません。
 
@@ -82,7 +83,7 @@ Campaign では、トランザクションメッセージとそれに関連す�
 Journey Orchestration では、トランザクションメッセージごとに 1 つのアクションを設定する必要があります。 次の手順に従います。
 
 1. 新しいアクションの作成 詳しくは、この[節](../action/action.md)を参照してください。
-1. 名前と説明を入力
+1. 名前と説明を入力します。
 1. 「**アクションタイプ**」フィールドで、**Adobe Campaign Classic** を選択します。
 1. 「**ペイロード**」フィールドをクリックし、 Campaign メッセージに対応する JSON ペイロードの例を貼り付けます。 アドビに問い合わせて、このペイロードを取得してください。
 1. ジャーニー キャンバスでマッピングするかどうかに応じて、さまざまなフィールドを静的または可変に調整します。 メールアドレスのチャネルパラメーターやパーソナライゼーションフィールド（ctx）など、特定のフィールドは、ジャーニーのコンテキストでマッピングの変数として定義する必要があります。

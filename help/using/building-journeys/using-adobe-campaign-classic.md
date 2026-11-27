@@ -3,17 +3,16 @@ product: adobe campaign
 solution: Journey Orchestration
 title: Adobe Campaign v7/v8 アクションの使用
 description: Adobe Campaign v7／v8 のアクションについて説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 4e59a256-d494-4407-a0a8-a2523eb1084e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '219'
+source-wordcount: '220'
 ht-degree: 97%
-
 ---
-
 # Adobe Campaign v7／v8 の使用 {#using_campaign_classic}
 
 
@@ -25,7 +24,7 @@ ht-degree: 97%
 >_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-統合は、Adobe Campaign v7 または v8 のユーザーが使用できます。 これにより、Adobe Campaign のトランザクションメッセージ機能を使用して、メール、プッシュ通知、SMS などを送信できるようになります。
+Adobe Campaign v7 または v8 を使用している場合は、統合を利用できます。 これにより、Adobe Campaign のトランザクションメッセージ機能を使用して、メール、プッシュ通知、SMS を送信できるようになります。
 
 Journey Orchestration インスタンスと Campaign インスタンスの接続は、プロビジョニング時にアドビが設定します。 アドビにご連絡ください。
 
