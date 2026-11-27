@@ -3,23 +3,11 @@ product: adobe campaign
 title: ジャーニーレポートについて
 description: ジャーニーレポートの作成方法
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 93768321-b171-4338-a440-6ea189a85a4a
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 21%
@@ -75,9 +63,9 @@ ht-degree: 21%
 
 これらのタブから、次の項目にアクセスできます。
 
-* **[!UICONTROL パネル]**：レポートに空のパネルまたはフリーフォームを追加して、データのフィルタリングを開始します。 詳しくは、[&#x200B; パネルの追加](../reporting/creating-your-journey-reports.md#adding-panels) セクションを参照してください
-* **[!UICONTROL ビジュアライゼーション]**：選択したビジュアライゼーション項目をドラッグ＆ドロップして、レポートにグラフィカルなディメンションを設定します。 詳しくは、「[&#x200B; ビジュアライゼーションの追加](../reporting/creating-your-journey-reports.md#adding-visualizations)」の節を参照してください。
-* **[!UICONTROL コンポーネント]**：様々なディメンション、指標、セグメントおよび期間でレポートをカスタマイズします。 詳しくは、「[&#x200B; コンポーネントの追加](../reporting/creating-your-journey-reports.md#adding-components)」の節を参照してください。
+* **[!UICONTROL パネル]**：レポートに空のパネルまたはフリーフォームを追加して、データのフィルタリングを開始します。 詳しくは、[ パネルの追加](../reporting/creating-your-journey-reports.md#adding-panels) セクションを参照してください
+* **[!UICONTROL ビジュアライゼーション]**：選択したビジュアライゼーション項目をドラッグ＆ドロップして、レポートにグラフィカルなディメンションを設定します。 詳しくは、「[ ビジュアライゼーションの追加](../reporting/creating-your-journey-reports.md#adding-visualizations)」の節を参照してください。
+* **[!UICONTROL コンポーネント]**：様々なディメンション、指標、セグメントおよび期間でレポートをカスタマイズします。 詳しくは、「[ コンポーネントの追加](../reporting/creating-your-journey-reports.md#adding-components)」の節を参照してください。
 
 ## ジャーニー概要テンプレート {#ootb-template}
 

@@ -3,23 +3,11 @@ product: adobe campaign
 title: アクションについて
 description: アクションの設定方法を学ぶ
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 34f7666b-1c91-4edd-b5d6-4c0513b9c4f3
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '344'
 ht-degree: 97%
@@ -50,7 +38,7 @@ ht-degree: 97%
 >
 >カスタムアクションの設定は、常に&#x200B;**技術ユーザー**&#x200B;が実行します。
 
-**アクション**&#x200B;のリストで「c」を押すと、新しいジャーニー、アクション、データソース、イベントを作成できます。 [!DNL Journey Orchestration]のショートカットについて詳しくは、[このセクション &#x200B;](../about/user-interface.md#section_ksq_zr1_ffb)を参照してください。
+**アクション**&#x200B;のリストで「c」を押すと、新しいジャーニー、アクション、データソース、イベントを作成できます。 [!DNL Journey Orchestration]のショートカットについて詳しくは、[このセクション ](../about/user-interface.md#section_ksq_zr1_ffb)を参照してください。
 
 アクションリストを表示したり、新しいアクションを設定したりするには、トップメニューの「**[!UICONTROL アクション]**」をクリックします。 アクションのリストが表示されます。 インターフェイスの詳細については、[このページ](../about/user-interface.md)を参照してください。
 

@@ -3,11 +3,8 @@ product: adobe campaign
 title: 反応イベント
 description: 反応イベントについて学ぶ
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '480'
 ht-degree: 68%
@@ -47,7 +44,7 @@ ht-degree: 68%
 >
 >リアクションイベントは、別のジャーニーで発生するメール、SMS、プッシュアクションを追跡することはできません。
 >
->リアクションイベントは、「トラッキング済み」タイプのリンクのクリックを追跡します（この[&#x200B; ページ &#x200B;](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html?lang=ja#about-tracked-urls)を参照）。 購読解除とミラーページのリンクは考慮しません。
+>リアクションイベントは、「トラッキング済み」タイプのリンクのクリックを追跡します（この[ ページ ](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html#about-tracked-urls)を参照）。 購読解除とミラーページのリンクは考慮しません。
 
 >[!IMPORTANT]
 >

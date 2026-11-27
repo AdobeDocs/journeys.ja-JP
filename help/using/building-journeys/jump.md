@@ -3,11 +3,8 @@ product: adobe campaign
 title: ジャーニー間でのジャンプ
 description: ジャーニー間でのジャンプ
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '857'
 ht-degree: 96%
@@ -35,7 +32,7 @@ ht-degree: 96%
 
 ## ライフサイクル
 
-例えば、ジャーニー A の&#x200B;**[!UICONTROL ジャンプ]**&#x200B;アクティビティをジャーニー B に追加したとします。ジャーニー A は&#x200B;**接触チャネルジャーニー**&#x200B;で、ジャーニー B は&#x200B;**ターゲットジャーニー**&#x200B;です。
+例えば、ジャーニー A の&#x200B;**[!UICONTROL ジャンプ]**&#x200B;アクティビティをジャーニー B に追加したとします。ジャーニー A は&#x200B;**接触チャネルジャーニー**&#x200B;で、ジャーニー B は&#x200B;**ターゲットジャーニー**です。
 実行プロセスの様々なステップを次に示します。
 
 **ジャーニー A** は外部イベントからトリガーされます。

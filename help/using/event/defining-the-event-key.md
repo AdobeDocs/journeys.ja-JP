@@ -3,23 +3,11 @@ product: adobe campaign
 title: イベントキーの定義
 description: イベントキーの定義方法を説明します
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 79bcf562-f971-42f1-a607-94a2510c4a07
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '452'
 ht-degree: 94%
@@ -55,7 +43,7 @@ CRM ID やメールアドレスなど、別のキーを使用する必要があ�
 
    ![](../assets/journey20.png)
 
-イベントを受け取ると、キーの値によって、イベントに関連付けられた人物を識別できます。 名前空間（[このページ &#x200B;](../event/selecting-the-namespace.md)を参照）に関連付けられている場合、キーを使用してAdobe Experience Platformでクエリを実行できます。 [このページ](../building-journeys/about-orchestration-activities.md)を参照してください。
+イベントを受け取ると、キーの値によって、イベントに関連付けられた人物を識別できます。 名前空間（[このページ ](../event/selecting-the-namespace.md)を参照）に関連付けられている場合、キーを使用してAdobe Experience Platformでクエリを実行できます。 [このページ](../building-journeys/about-orchestration-activities.md)を参照してください。
 このキーは、ある人物がジャーニー内にいるかどうかを確認するためにも使用されます。 1 人の人物が同じジャーニーの 2 つの異なる場所に存在することはできません。 その結果、同じキー（キー CRMID=3224 など）を同じジャーニー内の異なる場所に配置することはできません。
 
 また、より高度な操作を実行する場合は、高度な式関数（**[!UICONTROL 詳細設定モード]**）にアクセスできます。 これらの関数を使用すると、形式の変更、フィールドの連結、フィールドの一部のみを考慮する（先頭の 10 文字など）など、特定のクエリの実行に用いる値を操作できます。 [このページ](../expression/expressionadvanced.md)を参照してください。

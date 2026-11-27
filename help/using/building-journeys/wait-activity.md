@@ -3,11 +3,8 @@ product: adobe campaign
 title: 待機アクティビティ
 description: 待機アクティビティについて説明します
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 819ff3c3-0e3e-4d86-b5d2-10c5b10d19e6
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '427'
 ht-degree: 88%
@@ -27,7 +24,7 @@ ht-degree: 88%
 パス内の次のアクティビティを実行するまで待機する場合は、「**[!UICONTROL 待機]**」アクティビティを使用できます。 後に続くアクティビティを実行するタイミングを定義できます。 選択肢は次の 3 つあります。
 
 * [期間](#duration)
-* [&#x200B; カスタム](#custom)
+* [ カスタム](#custom)
   <!--* [Email send time optimization](#email_send_time_optimization)-->
 
 ## 待機アクティビティについて{#about_wait}

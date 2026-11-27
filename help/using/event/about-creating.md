@@ -3,23 +3,11 @@ product: adobe campaign
 title: イベントの作成
 description: イベントの作成方法
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2ae8854a-c3e7-469d-9f89-25b54bc3e894
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '625'
 ht-degree: 80%
@@ -37,7 +25,7 @@ ht-degree: 80%
 
 新しいイベントを設定する主な手順は次のとおりです。
 
-1. トップメニューで、「**[!UICONTROL イベント]**」タブをクリックします。 イベントのリストが表示されます。 インターフェイスについて詳しくは、[このページ &#x200B;](../about/user-interface.md)を参照してください。
+1. トップメニューで、「**[!UICONTROL イベント]**」タブをクリックします。 イベントのリストが表示されます。 インターフェイスについて詳しくは、[このページ ](../about/user-interface.md)を参照してください。
 
    ![](../assets/journey5.png)
 
@@ -59,7 +47,7 @@ ht-degree: 80%
 
    >[!NOTE]
    >
-   >イベントタイプについて詳しくは、[このセクション &#x200B;](../event/about-events.md)を参照してください。
+   >イベントタイプについて詳しくは、[このセクション ](../event/about-events.md)を参照してください。
 1. このイベントを使用しているジャーニーの数は、**[!UICONTROL 使用されている場所]**&#x200B;フィールドに表示されます。 「**[!UICONTROL ジャーニーを表示]**」アイコンをクリックすると、このイベントを使用しているジャーニーのリストを表示できます。
 1. スキーマフィールドとペイロードフィールドを定義します。ここで、[!DNL Journey Orchestration] が受信するイベント情報（通常はペイロードと呼ばれる）を選択します。 その後、この情報をジャーニーに使うことができます。 [このページ](../event/defining-the-payload-fields.md)を参照してください。
    >[!NOTE]

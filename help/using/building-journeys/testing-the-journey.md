@@ -3,11 +3,8 @@ product: adobe campaign
 title: ジャーニーのテスト
 description: ジャーニーのテストについて説明します
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '1658'
 ht-degree: 89%
@@ -79,7 +76,7 @@ ht-degree: 89%
 
 ## テストプロファイルの作成{#create-test-profile}
 
-新しいテストプロファイルを作成する場合の手順は、Adobe Experience Platformでプロファイルを作成する場合と同じです。 API呼び出しを通じて実行されます。 この[&#x200B; ページを参照](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=ja)
+新しいテストプロファイルを作成する場合の手順は、Adobe Experience Platformでプロファイルを作成する場合と同じです。 API呼び出しを通じて実行されます。 この[ ページを参照](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=ja)
 
 「プロファイルテストの詳細」 Mixinを含むプロファイルスキーマを使用する必要があります。 testProfile フラグは、この Mixin の一部です。
 
