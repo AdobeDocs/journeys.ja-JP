@@ -37,7 +37,7 @@ ht-degree: 69%
 
 1. 上部メニューで、「**[!UICONTROL ホーム]**」タブをクリックします。
 
-   ジャーニーのリストが表示されます。 インターフェイスについて詳しくは、[このページ ](../building-journeys/using-the-journey-designer.md)を参照してください。
+   ジャーニーのリストが表示されます。 インターフェイスについて詳しくは、[このページ &#x200B;](../building-journeys/using-the-journey-designer.md)を参照してください。
 
    ![](../assets/journey30.png)
 
@@ -53,11 +53,11 @@ ht-degree: 69%
 
    ![](../assets/journey33.png)
 
-1. 他のアクティビティをドラッグ&amp;ドロップして設定します。 [ イベントアクティビティ ](../building-journeys/event-activities.md)、[ オーケストレーションアクティビティ ](../building-journeys/about-orchestration-activities.md)および[ アクションアクティビティ ](../building-journeys/about-action-activities.md)のページを参照してください。
+1. 他のアクティビティをドラッグ&amp;ドロップして設定します。 [&#x200B; イベントアクティビティ &#x200B;](../building-journeys/event-activities.md)、[&#x200B; オーケストレーションアクティビティ &#x200B;](../building-journeys/about-orchestration-activities.md)および[&#x200B; アクションアクティビティ &#x200B;](../building-journeys/about-action-activities.md)のページを参照してください。
 
    ![](../assets/journey34.png)
 
-1. ジャーニーは自動的に保存されます。 ジャーニーをテストし、公開します。 [ ジャーニーのテスト ](../building-journeys/testing-the-journey.md)および[ ジャーニーの公開](../building-journeys/publishing-the-journey.md)を参照してください。
+1. ジャーニーは自動的に保存されます。 ジャーニーをテストし、公開します。 [&#x200B; ジャーニーのテスト &#x200B;](../building-journeys/testing-the-journey.md)および[&#x200B; ジャーニーの公開](../building-journeys/publishing-the-journey.md)を参照してください。
 
    ![](../assets/journey36.png)
 
@@ -79,4 +79,4 @@ ht-degree: 69%
 
 必要に応じて、ジャーニー内のすべての個人の進行を停止することもできます。 ジャーニーを停止すると、ジャーニー内のすべての個人がタイムアウトになります。
 
-ジャーニーを手動で終了または停止する方法については、この[ セクション ](../building-journeys/terminating-a-journey.md)を参照してください。
+ジャーニーを手動で終了または停止する方法については、この[&#x200B; セクション &#x200B;](../building-journeys/terminating-a-journey.md)を参照してください。
