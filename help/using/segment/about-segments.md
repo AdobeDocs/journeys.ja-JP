@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Adobe Experience Platform セグメントについて
 description: Adobe Experience Platform セグメントの設定方法について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '425'
+source-wordcount: '426'
 ht-degree: 58%
 ---
 # Adobe Experience Platform セグメントについて {#about-segments}
@@ -34,16 +35,16 @@ ht-degree: 58%
 >_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-[Adobe Experience Platform セグメント化サービス &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/segmentation/home.html?lang=ja)を使用してセグメントを作成している場合は、[!DNL Journey Orchestration]でそれらを活用できます。 専用のイベントアクティビティにより、Adobe Experience Platform セグメントの出入りに基づいて、個人をジャーニーに参加または前進させることができます。 これにより、シンプルまたは高度な式エディターを使用して、ジャーニー内の複雑な条件を構築することもできます。
+[Adobe Experience Platform セグメント化サービス ](https://experienceleague.adobe.com/docs/experience-platform/segmentation/home.html?lang=ja)を使用してセグメントを作成している場合は、[!DNL Journey Orchestration]でそれらを活用できます。 専用のイベントアクティビティにより、Adobe Experience Platform セグメントの出入りに基づいて、個人をジャーニーに参加または前進させることができます。 これにより、シンプルまたは高度な式エディターを使用して、ジャーニー内の複雑な条件を構築することもできます。
 
 「シルバー顧客」セグメントがあるとします。 このアクティビティを使用すると、新しいシルバーの顧客全員をジャーニーにエントリさせ、パーソナライズされた一連のメッセージを送ることができます。 また、このセグメントに基づいて条件を簡単に作成することもできます。
 
 [!DNL Journey Orchestration]が提供するセグメントの可能性は次のとおりです。
 
-* Adobe Experience Platform セグメントのリストにアクセスします。 [&#x200B; セグメントの作成](../segment/creating-a-segment.md)を参照してください。
-* セグメントをセグメント サービスを使用して作成するのと同じ方法で、[!DNL Journey Orchestration]で直接セグメントを作成します。 [&#x200B; セグメントの作成](../segment/creating-a-segment.md)を参照してください。
+* Adobe Experience Platform セグメントのリストにアクセスします。 [ セグメントの作成](../segment/creating-a-segment.md)を参照してください。
+* セグメントをセグメント サービスを使用して作成するのと同じ方法で、[!DNL Journey Orchestration]で直接セグメントを作成します。 [ セグメントの作成](../segment/creating-a-segment.md)を参照してください。
 * シンプルまたは高度な式エディターを使用して、ジャーニーの条件内のセグメントを活用します。 [条件でのセグメントの使用](../segment/using-a-segment.md)を参照してください。
-* Adobe Experience Platform セグメントのプロファイルの出入りをリッスンするために、**[!UICONTROL セグメント選定]** イベントをジャーニーに追加します。 [&#x200B; イベントアクティビティ &#x200B;](../building-journeys/segment-qualification-events.md)を参照してください。
+* Adobe Experience Platform セグメントのプロファイルの出入りをリッスンするために、**[!UICONTROL セグメント選定]** イベントをジャーニーに追加します。 [ イベントアクティビティ ](../building-journeys/segment-qualification-events.md)を参照してください。
 
 ## Journey Orchestrationの評価方法 {#evaluation-method-in-journey-orchestration}
 

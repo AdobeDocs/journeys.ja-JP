@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 指標およびディメンション
 description: Journey Orchestrationで使用できるディメンションと指標について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1092'
+source-wordcount: '1093'
 ht-degree: 10%
 ---
 # 指標およびディメンション {#concept_rfj_wpt_52b}
@@ -42,7 +43,7 @@ ht-degree: 10%
 
 次の表に、ジャーニーレポートで使用されるディメンションのリストとその定義を示します。
 
-ディメンションと指標の互換性について詳しくは、[このページ &#x200B;](../assets/do-not-localize/dynamic_report_compatibility_journey.pdf)を参照してください。
+ディメンションと指標の互換性について詳しくは、[このページ ](../assets/do-not-localize/dynamic_report_compatibility_journey.pdf)を参照してください。
 
 ## ジャーニー寸法 {#MBE_table_wk4_bnj_w2b}
 

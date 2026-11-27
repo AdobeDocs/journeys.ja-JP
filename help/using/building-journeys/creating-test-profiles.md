@@ -3,13 +3,12 @@ product: adobe campaign
 title: テストプロファイルの作成
 description: テストプロファイルの作成についてさらに詳しく
 exl-id: f1be46a8-04b9-4f40-b18e-9099099d2e1c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="レガシー" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '797'
 ht-degree: 92%
-
 ---
-
 # テストプロファイルの作成 {#create-test-profiles}
 
 

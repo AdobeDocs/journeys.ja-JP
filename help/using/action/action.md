@@ -2,6 +2,7 @@
 product: adobe campaign
 title: アクションについて
 description: アクションの設定方法を学ぶ
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '343'
+source-wordcount: '344'
 ht-degree: 97%
 ---
 # アクションについて {#about_actions}
@@ -41,7 +42,7 @@ ht-degree: 97%
 
 アクションとは、プッシュ通知、メール、SMS、またはビジネスで使用するその他のデジタルエンゲージメントの手段など、パーソナライズされたリアルタイムのエクスペリエンスを顧客に提供するための接続です。
 
-カスタムアクションを使用すると、メッセージや API 呼び出しを送信するサードパーティシステムの接続を設定できます。 アクションは、JSON 形式のペイロードを使用した REST API を介して呼び出すことができる、任意のプロバイダーの任意のサービスで設定できます。
+カスタムアクションを使用すると、メッセージや API 呼び出しを送信するためのサードパーティシステムの接続を設定できます。 アクションは、JSON 形式のペイロードを使用した REST API を介して呼び出すことができる、任意のプロバイダーの任意のサービスで設定できます。
 
 アクションは、ジャーニーの左側のパレットの「**[!UICONTROL アクション]**」カテゴリで使用できます。 [このページ](../building-journeys/about-action-activities.md)を参照してください。
 
@@ -49,7 +50,7 @@ ht-degree: 97%
 >
 >カスタムアクションの設定は、常に&#x200B;**技術ユーザー**&#x200B;が実行します。
 
-**アクション**&#x200B;のリストで「c」を押すと、新しいジャーニー、アクション、データソース、イベントを作成できます。 [!DNL Journey Orchestration]のショートカットについて詳しくは、[このセクション &#x200B;](../about/user-interface.md#section_ksq_zr1_ffb)を参照してください。
+**アクション**&#x200B;のリストで「c」を押すと、新しいジャーニー、アクション、データソース、イベントを作成できます。 [!DNL Journey Orchestration]のショートカットについて詳しくは、[このセクション ](../about/user-interface.md#section_ksq_zr1_ffb)を参照してください。
 
 アクションリストを表示したり、新しいアクションを設定したりするには、トップメニューの「**[!UICONTROL アクション]**」をクリックします。 アクションのリストが表示されます。 インターフェイスの詳細については、[このページ](../about/user-interface.md)を参照してください。
 

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: ペイロードのプレビュー
 description: ペイロードのプレビュー方法を説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '170'
+source-wordcount: '171'
 ht-degree: 96%
 ---
 # ペイロードのプレビュー {#concept_jgf_4yk_4fb}
@@ -38,7 +39,7 @@ ht-degree: 96%
 
 >[!NOTE]
 >
->システム生成イベントの場合、イベントを作成する際、ペイロードプレビューを表示する前にイベントを保存して再度開きます。 この手順は、ペイロードでイベント ID を生成するために必要です。
+>システム生成イベントの場合、イベントを作成する際、ペイロードプレビューを表示する前にイベントを保存して再度開きます。 この手順は、ペイロード内にイベント ID を生成するために必要です。
 
 1. 「**[!UICONTROL ペイロードを表示]**」アイコンをクリックして、システムが想定するペイロードをプレビューします。
 

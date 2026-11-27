@@ -1,30 +1,29 @@
 ---
 title: ステップイベントフィールドの一覧
 description: 従来のフィールド
+badge: label="レガシー" type="Informative"
 feature: Journeys
 topic: Content Management
 role: User
 level: Intermediate
 exl-id: c3667870-4aa5-4693-b6b7-ef2a3de8658e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '91'
-ht-degree: 51%
-
+source-wordcount: '100'
+ht-degree: 100%
 ---
-
-# 従来のフィールドについて {#sharing-legacy-fields}
+# レガシーフィールドについて {#sharing-legacy-fields}
 
 
 >[!CAUTION]
 >
->**Adobe Journey Optimizerをお探しですか** Journey Optimizerのドキュメントについては、[&#x200B; こちら &#x200B;](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/ajo-home){target="_blank"} をクリックしてください。
+>**Adobe Journey Optimizer をお探しですか**？ Journey Optimizer のドキュメントについて詳しくは、[こちら](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/ajo-home){target="_blank"}をクリックしてください。
 >
 >
->_このドキュメントでは、Journey Optimizerに置き換えられた従来のJourney Orchestration マテリアルについて説明します。 Journey OrchestrationやJourney Optimizerへのアクセスに関するご質問は、アカウントチームにお問い合わせください。_
+>_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-このカテゴリには、元のステップイベントフィールドが含まれます。これらのフィールドは、次のフィールドグループに属しています。
+このカテゴリには、元のステップイベントフィールドが含まれます。 これらのフィールドは、次のフィールドグループに属しています。
 
 * [journeySteps イベントの共通フィールド](../building-journeys/sharing-common-fields.md)
 * [journeyStep イベントのアクション実行フィールド](../building-journeys/sharing-execution-fields.md)

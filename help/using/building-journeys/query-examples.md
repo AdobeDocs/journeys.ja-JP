@@ -5,13 +5,12 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 07d25f8e-0065-4410-9895-ffa15d6447bb
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="レガシー" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1341'
+source-wordcount: '1342'
 ht-degree: 93%
-
 ---
-
 # クエリの例{#query-examples}
 
 
@@ -303,7 +302,7 @@ timestamp > (now() - interval '30' day)
 GROUP BY _experience.journeyOrchestration.stepEvents.journeyVersionName
 ```
 
-このクエリは、すべてのジャーニー名のリストと、クエリされたプロファイルがジャーニーにエントリした回数を返します。
+このクエリは、すべてのジャーニー名のリストと、照会対象のプロファイルがジャーニーにエントリした回数を返します。
 
 **1 日あたりのジャーニーの対象となったプロファイルの数**
 
@@ -327,7 +326,7 @@ GROUP BY DATE(timestamp)
 ORDER BY DATE(timestamp) desc
 ```
 
-このクエリは、指定した期間に 1 日ごとにジャーニーにエントリしたプロファイルの数を返します。 プロファイルが別の ID を使用してエントリした場合は、2 回カウントされます。 再エントリを有効にすると、別の日にジャーニーに再エントリした場合、プロファイル数が複数日にわたって重複する場合があります。
+このクエリは、指定した期間に 1 日ごとにジャーニーにエントリしたプロファイルの数を返します。 プロファイルが複数の ID を使用してエントリした場合は、2 回カウントされます。 再エントリを有効にすると、別の日にジャーニーに再エントリした場合、プロファイル数が複数日にわたって重複する場合があります。
 
 ## 「セグメントを読み取り」に関連するクエリ {#read-segment-queries}
 
@@ -405,7 +404,7 @@ _experience.journeyOrchestration.journey.versionID = '180ad071-d42d-42bb-8724-2a
 _experience.journeyOrchestration.serviceEvents.segmentExportJob.eventCode = 'ERROR_INSTANCE_BAD_NAMESPACE'
 ```
 
-クエリは、プロファイル ID に無効な名前空間が存在する、もしくはその名前空間の ID がないという理由でジャーニーによって破棄された、すべてのプロファイル ID を返します。
+クエリは、無効な名前空間がある、またはその名前空間の ID がないという理由でジャーニーによって破棄された、すべてのプロファイル ID を返します。
 
 **ID マップがないという理由でジャーニーによって破棄されたプロファイルの数**
 
@@ -471,7 +470,7 @@ _experience.journeyOrchestration.journey.versionID = '180ad071-d42d-42bb-8724-2a
 _experience.journeyOrchestration.serviceEvents.segmentExportJob.eventCode = 'ERROR_INSTANCE_INTERNAL'
 ```
 
-クエリは、一部の内部エラーが理由でジャーニーによって破棄されたすべてのプロファイル ID を返します。
+クエリは、何らかの内部エラーが理由でジャーニーによって破棄されたすべてのプロファイル ID を返します。
 
 **特定のジャーニーバージョンに関するセグメントを読み取りの概要**
 
@@ -493,7 +492,7 @@ WHERE
     _experience.journeyOrchestration.serviceEvents.segmentExportJob.eventType = 'segmenttrigger-orchestrator'
 ```
 
-指定されたジャーニーバージョンに関連するすべてのサービスイベントを返します。 次の一連の操作に従うこともできます。
+指定されたジャーニーバージョンに関連するすべてのサービスイベントを返します。 次の一連の操作をたどることができます。
 
 * トピック作成
 * エクスポートジョブの作成
@@ -504,7 +503,7 @@ WHERE
 
 * トピックまたはエクスポートジョブの作成でのエラー（Segment Export API 呼び出しのタイムアウトを含む）
 * 動作停止の可能性があるエクスポートジョブ（特定のジャーニーバージョンの場合、エクスポートジョブの終了に関するイベントはありません）
-* セカンダリの問題（エクスポートジョブ終了イベントを受け取ったが、セカンダリ処理終了イベントを受け取っていない場合）
+* ワーカーの問題（エクスポートジョブ終了イベントを受け取ったが、ワーカー処理終了イベントを受け取っていない場合）
 
 重要事項：このクエリでイベントが返されない場合、次のいずれかの理由が原因である可能性があります。
 
@@ -713,7 +712,7 @@ _experience.journeyOrchestration.journey.versionID = 'a868f3c9-4888-46ac-a274-94
 _experience.journeyOrchestration.serviceEvents.dispatcher.eventType = 'ERROR_SEGMENT_REALISATION_CONDITION_MISMATCH'
 ```
 
-このクエリは、間違ったセグメント適合が理由で、ジャーニーバージョンによって破棄されたすべてのプロファイル ID を返します。
+このクエリは、誤ったセグメント実現が原因でジャーニーバージョンによって破棄されたすべてのプロファイル ID を返します。
 
 **特定のプロファイルに対して他の理由で破棄された「セグメントの選定」イベント**
 

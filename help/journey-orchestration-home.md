@@ -3,6 +3,7 @@ keywords: ジャーニー、ホーム、人気のトピック
 product: adobe campaign
 title: Journey Orchestration 製品ドキュメント
 description: ジャーニーの実装と作成に関する簡単なハウツー手順については、Adobe Journey Orchestration ガイドを参照してください。
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '270'
+source-wordcount: '271'
 ht-degree: 100%
 ---
 # Journey Orchestration ガイド {#journeys-documentation}
@@ -36,7 +37,7 @@ ht-degree: 100%
 ## 基本を学ぶ
 
 * **[Journey Orchestration とは](using/about/about-journey-orchestration.md)**<br/>
-詳しくは、Journey Orchestration を参照してください。
+Journey Orchestration の詳細を参照してください。
 
 * **[最初のジャーニーを作成する](using/about/get-started.md)**<br/>
 Journey Orchestration を設定し、初めてのジャーニーを作成するための主な手順を確認します。
@@ -87,10 +88,10 @@ Journey Orchestration を設定し、初めてのジャーニーを作成する�
 ## その他のリソース
 
 * [Journey Orchestration 製品ページ](https://www.adobe.com/jp/experience-platform/journey-orchestration.html)
-* [Experience Platform ドキュメント](https://www.adobe.com/jp/experience-platform/documentation-and-developer-resources.html)
-* [リアルタイム顧客プロファイルのドキュメント](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=ja)
+* [Experience Platform ドキュメンテーション](https://www.adobe.com/jp/experience-platform/documentation-and-developer-resources.html)
+* [リアルタイム顧客プロファイルのドキュメンテーション](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=ja)
 * [Experience Cloud XDM フィールド定義](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=ja)
 * [ID 名前空間ドキュメント](https://experienceleague.adobe.com/docs/experience-platform/identity/home.html?lang=ja)
 * [ストリーミング取り込み API](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/overview.html?lang=ja)
-* [Campaign Standard トランザクションメッセージングドキュメント](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=ja)
+* [Campaign Standard トランザクションメッセージングドキュメンテーション](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=ja)
 

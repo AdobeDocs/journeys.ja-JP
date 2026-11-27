@@ -2,17 +2,16 @@
 product: adobe campaign
 title: セグメントの選定イベント
 description: セグメントの選定イベントについて学ぶ
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '887'
+source-wordcount: '888'
 ht-degree: 91%
-
 ---
-
 # セグメントの選定イベント {#segment-qualification}
 
 
@@ -110,7 +109,7 @@ ht-degree: 91%
 
 ![](../assets/segment-error.png)
 
-データソースとジャーニーで使用されるアクションのキャップルールを設定し、データソースの過負荷を回避します（[&#128279;](../api/capping.md)を参照）。 キャップルールには再試行がないことに注意してください。 再試行が必要な場合は、条件やアクションで「**[!UICONTROL タイムアウトまたはエラーの場合に代替パスを追加]**」ボックスをオンにし、ジャーニーで代替パスを使用する必要があります。
+データソースとジャーニーで使用されるアクションのキャップルールを設定し、データソースの過負荷を回避します（[](../api/capping.md)を参照）。 キャップルールには再試行がないことに注意してください。 再試行が必要な場合は、条件やアクションで「**[!UICONTROL タイムアウトまたはエラーの場合に代替パスを追加]**」ボックスをオンにし、ジャーニーで代替パスを使用する必要があります。
 
 本番稼働ジャーニーでセグメントを使用する前には、必ず、このセグメントに選定された個人の数を評価してください。 これを行うには、Adobe Experience Platformの&#x200B;**[!UICONTROL セグメント]** セクションを確認し、右側のグラフを確認します。
 

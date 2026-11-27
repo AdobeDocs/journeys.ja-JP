@@ -2,6 +2,7 @@
 product: adobe campaign
 title: カスタムアクション設定について
 description: カスタムアクションの設定方法を学ぶ
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '376'
 ht-degree: 89%
 ---
 # カスタムアクション設定について {#concept_sxy_bzs_dgb}
@@ -38,7 +39,7 @@ ht-degree: 89%
 
 制限事項については、[このページ](../about/limitations.md)を参照してください。
 
-カスタムアクションパラメーターでは、単純なコレクションとオブジェクトのコレクションを渡すことができます。 制限については、[このページ &#x200B;](../usecase/collections.md#limitations)を参照してください。 また、パラメーターは想定される形式（例：文字列、10 進数など）になっています。 これらの想定される形式に従うように注意する必要があります。 この[ユースケース](../usecase/collections.md)を参照してください。
+カスタムアクションパラメーターでは、単純なコレクションとオブジェクトのコレクションを渡すことができます。 制限については、[このページ ](../usecase/collections.md#limitations)を参照してください。 また、パラメーターは想定される形式（例：文字列、10 進数など）になっています。 これらの想定される形式に従うように注意する必要があります。 この[ユースケース](../usecase/collections.md)を参照してください。
 
 カスタムアクションを設定する際に必要な主な手順は次のとおりです。
 

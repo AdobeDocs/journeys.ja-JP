@@ -2,6 +2,7 @@
 product: adobe campaign
 title: シンプルなユースケースについて
 description: ジャーニーのシンプルなユースケースの詳細を説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '237'
 ht-degree: 100%
 ---
 # シンプルなユースケースについて{#concept_grh_vby_w2b}
@@ -46,7 +47,7 @@ Marlton というホテルブランドの例を見てみましょう。 彼ら�
 
 ## 前提条件 {#prerequisites}
 
-このユースケースでは、Adobe Campaign Standard で 1 つの電子メールトランザクションメッセージテンプレートを設計しました。 ここでは、イベントのトランザクションメッセージテンプレートを使用します。 この[ページ](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=ja)を参照してください。
+このユースケースでは、Adobe Campaign Standard で 1 つのメールトランザクションメッセージテンプレートを設計しました。 ここでは、イベントのトランザクションメッセージテンプレートを使用します。 この[ページ](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=ja)を参照してください。
 
 Adobe Campaign Standard はメールを送信するように設定されています。
 

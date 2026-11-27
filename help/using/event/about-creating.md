@@ -2,6 +2,7 @@
 product: adobe campaign
 title: イベントの作成
 description: イベントの作成方法
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 79%
+source-wordcount: '625'
+ht-degree: 80%
 ---
 # 新しいイベントの作成 {#section_tbk_5qt_pgb}
 
@@ -36,7 +37,7 @@ ht-degree: 79%
 
 新しいイベントを設定する主な手順は次のとおりです。
 
-1. トップメニューで、「**[!UICONTROL イベント]**」タブをクリックします。 イベントのリストが表示されます。 インターフェイスについて詳しくは、[このページ &#x200B;](../about/user-interface.md)を参照してください。
+1. トップメニューで、「**[!UICONTROL イベント]**」タブをクリックします。 イベントのリストが表示されます。 インターフェイスについて詳しくは、[このページ ](../about/user-interface.md)を参照してください。
 
    ![](../assets/journey5.png)
 
@@ -58,7 +59,7 @@ ht-degree: 79%
 
    >[!NOTE]
    >
-   >イベントタイプについて詳しくは、[このセクション &#x200B;](../event/about-events.md)を参照してください。
+   >イベントタイプについて詳しくは、[このセクション ](../event/about-events.md)を参照してください。
 1. このイベントを使用しているジャーニーの数は、**[!UICONTROL 使用されている場所]**&#x200B;フィールドに表示されます。 「**[!UICONTROL ジャーニーを表示]**」アイコンをクリックすると、このイベントを使用しているジャーニーのリストを表示できます。
 1. スキーマフィールドとペイロードフィールドを定義します。ここで、[!DNL Journey Orchestration] が受信するイベント情報（通常はペイロードと呼ばれる）を選択します。 その後、この情報をジャーニーに使うことができます。 [このページ](../event/defining-the-payload-fields.md)を参照してください。
    >[!NOTE]
@@ -68,14 +69,14 @@ ht-degree: 79%
 1. ルールベースのイベントの場合は、「**[!UICONTROL イベント ID 条件]**」フィールド内でクリックします。 簡単な式エディターを使用して、ジャーニーをトリガーするイベントを識別するためにシステムが使用する条件を定義します。
    ![](../assets/alpha-event6.png)
 
-   この例では、プロファイルの市区町村に基づいて条件を作成しました。 つまり、この条件（**[!UICONTROL City]** フィールドと&#x200B;**[!UICONTROL Paris]** フィールド）に一致するイベントを受け取ると、システムは常にJourney Orchestrationに渡します。
+   この例では、プロファイルの市に基づいて条件を作成しました。 つまり、この条件（**[!UICONTROL City]** フィールドと&#x200B;**[!UICONTROL Paris]** フィールド）に一致するイベントを受け取ると、システムは常にJourney Orchestrationに渡します。
 
    >[!NOTE]
    >
    >**[!UICONTROL イベント ID 条件]**&#x200B;を定義する際に、高度な式エディターは使用できません。 シンプルな式エディターでは、すべての演算子が使用できるわけではなく、データタイプに応じて異なります。 例えば、文字列タイプのフィールドには、「次を含む」または「次と等しい」を使用できます。
 
 1. 名前空間を追加します。 この手順はオプションですが、名前空間を追加すると、リアルタイム顧客プロファイルサービスに保存されている情報を活用できるため、推奨されています。 イベントのキーのタイプを定義します。 [このページ](../event/selecting-the-namespace.md)を参照してください。
-1. キーを定義します。ペイロードフィールドからフィールドを選択するか、イベントに関連付けられた個人を識別する数式を定義します。 このキーは、名前空間を選択すると自動的に設定されます（編集は可能）。 [!DNL Journey Orchestration]では、名前空間に対応するキーが選択されます（例：電子メール名前空間を選択した場合、電子メールキーが選択されます）。 [このページ](../event/defining-the-event-key.md)を参照してください。
+1. キーを定義します。ペイロードフィールドからフィールドを選択するか、イベントに関連付けられた人物を識別する数式を定義します。 このキーは、名前空間を選択すると自動的に設定されます（編集は可能）。 [!DNL Journey Orchestration]では、名前空間に対応するキーが選択されます（例：電子メール名前空間を選択した場合、電子メールキーが選択されます）。 [このページ](../event/defining-the-event-key.md)を参照してください。
 1. 「**[!UICONTROL 保存]**」をクリックします。
 
    ![](../assets/journey7.png)

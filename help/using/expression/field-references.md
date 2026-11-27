@@ -2,6 +2,7 @@
 product: adobe campaign
 title: フィールド参照
 description: 高度な式でのフィールド参照について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '614'
+source-wordcount: '615'
 ht-degree: 95%
 ---
 # フィールド参照 {#concept_fkj_ll5_dgb}
@@ -36,7 +37,7 @@ ht-degree: 95%
 
 フィールド参照は、イベントまたはフィールドグループに添付できます。 意味のある情報は、フィールドの名前とパスだけです。
 
-フィールドに特殊文字を使用する場合は、二重または一重の引用符を使用する必要があります。 次のような場合には引用符が必要です。
+フィールドに特殊文字を使用する場合は、二重引用符または一重引用符を使用する必要があります。 次のような場合には引用符が必要です。
 
 * フィールドが数字で始まる
 * フィールドが「-」文字で始まる
@@ -56,7 +57,7 @@ ht-degree: 95%
 
 式では、イベントフィールドは「@」で参照され、データソースフィールドは「#」で参照されます。
 
-構文の色を使用して、イベントフィールド（緑）とフィールドグループ（青）を視覚的に区別します。
+構文の色分けを使用して、イベントフィールド（緑）とフィールドグループ（青）を視覚的に区別します。
 
 ## フィールド参照のデフォルト値 {#default-value}
 

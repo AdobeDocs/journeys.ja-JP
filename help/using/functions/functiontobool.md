@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toBool
 description: toBool 関数について説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,16 +19,16 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '75'
+source-wordcount: '76'
 ht-degree: 100%
 ---
 # toBool {#toBool}
 
 引数の値をタイプに応じてブール値に変換します。
 
-* 文字列から変換する場合：文字列値をブール値として変換します。文字列値が「true」の場合は true、それ以外の場合は false を返します。
+* 文字列から変換する場合：文字列値をブール値として変換しようとします。文字列値が「true」の場合は true、それ以外の場合は false を返します。
 * 数値から変換する場合：数値が 0 に等しくない場合は true 、それ以外の場合は false を返します。
 
 ## カテゴリ

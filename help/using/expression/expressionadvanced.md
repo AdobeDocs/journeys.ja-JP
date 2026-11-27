@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 高度な式エディターについて
 description: 高度な式の作成方法を学ぶ
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '618'
+source-wordcount: '619'
 ht-degree: 100%
 ---
 # 高度な式エディターについて {#concept_uyj_trt_52b}
@@ -94,7 +95,7 @@ _高度な式エディターのインターフェイス_
 
 **高度な式エディターで条件を作成する場合のパラメーターの必要性**
 
-パラメーターの呼び出しが必要な外部データソースからフィールドを選択する場合（[このページ](../datasource/external-data-sources.md)を参照）。 例えば、天候関連のデータソースでは、頻繁に使用されるパラメーターは「市区町村」です。 そのため、この市区町村パラメーターを取得する場所を選択する必要があります。 関数をパラメーターに適用して、形式の変更や連結を実行することもできます。
+パラメーターの呼び出しが必要な外部データソースからフィールドを選択する場合（[このページ](../datasource/external-data-sources.md)を参照）。 例えば、天候関連のデータソースでは、頻繁に使用されるパラメーターは「city」です。 そのため、この市区町村パラメーターを取得する場所を選択する必要があります。 関数をパラメーターに適用して、形式の変更や連結を実行することもできます。
 
 ![](../assets/journeyuc2_19.png)
 

@@ -3,6 +3,7 @@ product: adobe campaign
 title: ジャーニー API の基本を学ぶ
 description: ジャーニー API の詳細について説明します
 products: journeys
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '925'
+source-wordcount: '926'
 ht-degree: 87%
 ---
 # ジャーニー API の基本を学ぶ
@@ -60,7 +61,7 @@ API 呼び出しがジャーニーによって実行されるたびに、API エ
 
 ## データソースとカスタムアクションの処理能力 {#capacity}
 
-**外部データソース**&#x200B;の場合、1 秒あたりの最大呼び出し回数は 15 に制限されています。 この上限を超えると、使用中の API に応じて、追加の呼び出しは破棄されるかキューに入れられます。 アドビに連絡して許可リストにエンドポイントを含めることにより、プライベート外部データソースについてこの上限を増やすことができますが、これはパブリック外部データソースの場合に選択できるオプションではありません。 * [データソースの設定方法についてはこちらを参照してください](../datasource/about-data-sources.md)。
+**外部データソース**&#x200B;の場合、1 秒あたりの最大呼び出し回数は 15 に制限されています。 この上限を超えると、使用中の API に応じて、追加の呼び出しは破棄されるかキューに入れられます。 アドビに連絡してエンドポイントを許可リストに追加してもらうことにより、プライベート外部データソースについてこの上限を増やすことができますが、これはパブリック外部データソースの場合に選択できるオプションではありません。 * [データソースの設定方法についてはこちらを参照してください](../datasource/about-data-sources.md)。
 
 >[!NOTE]
 >
@@ -81,7 +82,7 @@ API 呼び出しがジャーニーによって実行されるたびに、API エ
 
 >[!CAUTION]
 >
->アクセストークンを生成するJWT メソッドは非推奨（廃止予定）になりました。 すべての新しい統合は、[OAuth サーバー間の認証方法](https://experienceleague.adobe.com/docs/experience-platform/landing/platform-apis/api-authentication.html?lang=ja#select-oauth-server-to-server)を使用して作成する必要があります。 また、アドビでは、既存の統合を OAuth 方法に移行することをお勧めします。
+>アクセストークンを生成するJWT メソッドは非推奨（廃止予定）になりました。 すべての新しい統合は、[OAuth サーバー間の認証方法](https://experienceleague.adobe.com/docs/experience-platform/landing/platform-apis/api-authentication.html#select-oauth-server-to-server)を使用して作成する必要があります。 また、アドビでは、既存の統合を OAuth 方法に移行することをお勧めします。
 >
 >次の重要なドキュメントを参照してください。
 >[JWTからOAuth](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/migration/)へのアプリケーションの移行ガイド

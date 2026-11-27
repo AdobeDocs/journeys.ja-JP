@@ -2,6 +2,7 @@
 product: adobe campaign
 title: データソースの設定
 description: ジャーニーの高度なユースケースでデータソースを設定する方法を説明します
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '534'
 ht-degree: 100%
 ---
 # データソースの設定 {#concept_vml_hdy_w2b}
@@ -34,7 +35,7 @@ ht-degree: 100%
 >_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-このユースケースでは、メッセージにパーソナライゼーションデータを使用します。 また、そのユーザーがロイヤルティメンバーで、過去 24 時間に連絡されたかどうかも確認する必要があります。 この情報は、リアルタイム顧客プロファイルデータベースに保存されています。 **技術ユーザー**&#x200B;は、Adobe Experience Platform のデータソースを設定してこれらのフィールドを取得する必要があります。
+このユースケースでは、メッセージにパーソナライゼーションデータを使用します。 また、そのユーザーがロイヤルティメンバーで、過去 24 時間に連絡されていないかどうかも確認する必要があります。 この情報は、リアルタイム顧客プロファイルデータベースに保存されています。 **技術ユーザー**&#x200B;は、Adobe Experience Platform のデータソースを設定してこれらのフィールドを取得する必要があります。
 
 データソースの設定について詳しくは、[このページ](../datasource/about-data-sources.md)を参照してください。
 
@@ -71,7 +72,7 @@ ht-degree: 100%
    >
    >セキュリティ上の理由から、HTTPS の使用を強くお勧めします。
 
-1. 外部サービスの設定に応じて認証を&#x200B;**[!UICONTROL 認証なし]**、**[!UICONTROL 基本]**、**[!UICONTROL カスタム]**、**[!UICONTROL API キー]**&#x200B;のいずれかに設定します。 この例では、タイプに「基本」を選択し、API 呼び出しのユーザー名とパスワードを指定します。
+1. 外部サービスの設定に応じて認証を&#x200B;**[!UICONTROL 認証なし]**、**[!UICONTROL 基本]**、**[!UICONTROL カスタム]**、**[!UICONTROL API キー]**&#x200B;のいずれかに設定します。 この例では、タイプに「Basic」を選択し、API 呼び出しのユーザー名とパスワードを指定します。
 
    ![](../assets/journeyuc2_10.png)
 
@@ -92,4 +93,4 @@ ht-degree: 100%
 
 1. 「**[!UICONTROL 保存]**」をクリックします。
 
-   データソースが設定され、ジャーニーで使用できる状態になります。
+   データソースが設定され、ジャーニーで使用できる状態になりました。

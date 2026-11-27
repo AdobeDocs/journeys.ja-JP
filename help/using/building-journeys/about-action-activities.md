@@ -2,17 +2,16 @@
 product: adobe campaign
 title: アクションアクティビティについて
 description: アクションアクティビティについて詳しく見る
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5436602f-af7a-41db-8b10-d3d28a6d0cd0
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '251'
+source-wordcount: '252'
 ht-degree: 52%
-
 ---
-
 # アクションアクティビティについて {#concept_hbj_hrt_52b}
 
 
@@ -33,7 +32,7 @@ ht-degree: 52%
 
 Adobe Campaign Standardを使用している場合は、次のすぐに使用できるアクションアクティビティを使用できます：**[!UICONTROL 電子メール]**、**[!UICONTROL プッシュ]**、**[!UICONTROL SMS]**。 [このページ](../building-journeys/using-adobe-campaign-actions.md)を参照してください。
 
-カスタムアクションを設定している場合は、ここに表示されます（[このページ &#x200B;](../building-journeys/using-custom-actions.md)を参照）。
+カスタムアクションを設定している場合は、ここに表示されます（[このページ ](../building-journeys/using-custom-actions.md)を参照）。
 
 キャンバスにアクションアクティビティをドロップすると、**[!UICONTROL ラベル]**&#x200B;を定義できます。 これにより、キャンバスのアクティビティの下に表示されるアクション名にサフィックスを追加できます。 これは、ジャーニーで同じアクションを何度も使用し、より簡単に識別したい場合に役立ちます。 レポートも読みやすくなります。 また、オプションで&#x200B;**[!UICONTROL 説明]**&#x200B;を追加することもできます。
 

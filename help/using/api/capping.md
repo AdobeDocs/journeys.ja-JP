@@ -3,6 +3,7 @@ product: adobe campaign
 title: Capping API の説明
 description: Capping APIについて詳しく説明します。
 products: journeys
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '639'
+source-wordcount: '640'
 ht-degree: 97%
 ---
 
@@ -49,7 +50,7 @@ Capping APIは、キャッピング設定を作成、設定、監視するのに
 | [!DNL POST] | /endpointConfigs/`{uid}`/canDeploy | エンドポイントキャップ設定をデプロイできるかどうかの確認 |
 | [!DNL PUT] | /endpointConfigs/`{uid}` | エンドポイントキャップ設定の更新 |
 | [!DNL GET] | /endpointConfigs/`{uid}` | エンドポイントキャップ設定の取得 |
-| [!DNL DELETE] | /endpointConfigs/`{uid}` | エンポイントキャップ設定の削除 |
+| [!DNL DELETE] | /endpointConfigs/`{uid}` | エンドポイントキャップ設定の削除 |
 
 設定を作成または更新すると、ペイロードの構文と整合性を保証するチェックが自動的に実行されます。
 問題が発生した場合は、設定を修正するのに役立つ警告またはエラーが返されます。
@@ -110,7 +111,7 @@ Capping APIは、キャッピング設定を作成、設定、監視するのに
 "ok" or "error"
 ```
 
-潜在的なエラーは次のとおりです。
+考えられるエラーは次のとおりです。
 
 * **ERR_ENDPOINTCONFIG_100**：キャップ設定：URL が見つからないか、無効です
 * **ERR_ENDPOINTCONFIG_101**：キャップ設定：不正な URL です
@@ -123,7 +124,7 @@ Capping APIは、キャッピング設定を作成、設定、監視するのに
 * **ERR_ENDPOINTCONFIG_112**：キャップ設定：エンドポイント設定を作成できません：JSON ペイロードが予想されます
 * **ERR_AUTHORING_ENDPOINTCONFIG_1**：無効なサービス名 `<!--<given value>-->`：「dataSource」または「action」である必要があります
 
-潜在的な警告は次のとおりです。
+考えられる警告は次のとおりです。
 
 **ERR_ENDPOINTCONFIG_106**：キャップ設定：最大 HTTP 接続数が定義されていません：デフォルトではキャップなし
 

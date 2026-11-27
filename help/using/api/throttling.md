@@ -3,6 +3,7 @@ product: adobe campaign
 title: Throttling API の使用
 description: Throttling API の詳細について説明します
 products: journeys
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '836'
 ht-degree: 97%
 ---
 # Throttling API の使用
@@ -208,7 +209,7 @@ forceDelete パラメーターを使用すると、1 回の API 呼び出しで�
 
 設定のデプロイを解除した後は、設定を更新して再デプロイできます。 これにより、新しいランタイム設定が作成され、今後のアクションの実行で考慮されます。
 
-既にデプロイされている設定を更新すると、新しい値が直ちに考慮されます。 基になるシステムリソースは、自動的に適応されます。 これは、設定をデプロイ解除してから再デプロイする場合に比べて最適です。
+既にデプロイされている設定を更新すると、新しい値が直ちに考慮されます。 基になるシステムリソースは、自動的に調整されます。 これは、設定をデプロイ解除してから再デプロイする場合に比べて最適です。
 
 ## 応答の例 {#responses}
 

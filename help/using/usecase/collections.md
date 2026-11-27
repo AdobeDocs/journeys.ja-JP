@@ -7,9 +7,10 @@ exl-id: 9ed62a74-3c51-4f15-af8a-d530ddf80b51
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="レガシー" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '481'
+source-wordcount: '482'
 ht-degree: 100%
 ---
 # カスタムアクションを使用したコレクションの動的な受け渡し{#passing-collection}
@@ -62,7 +63,7 @@ ht-degree: 100%
 
 ## 制限事項 {#limitations}
 
-* オブジェクト配列内にオブジェクトの配列がネストされたコレクションは、現時点ではサポートされていません。 例：
+* オブジェクト配列内にネストされたオブジェクトの配列は、現時点ではサポートされていません。 例：
 
   ```
   {
@@ -77,7 +78,7 @@ ht-degree: 100%
   }
   ```
 
-* テストモードを使用してコレクションをテストするには、コードビューモードを使用する必要があります。 ビジネスイベントに対しては、現時点ではコードビューモードはサポートされていません。 コレクションは、単一の要素でのみ送信できます。
+* テストモードを使用してコレクションをテストするには、コードビューモードを使用する必要があります。 ビジネスイベントに対しては、現時点ではコードビューモードはサポートされていません。 単一の要素を含むコレクションのみ送信できます。
 
 ## 一般的な手順 {#general-procedure}
 
@@ -151,7 +152,7 @@ ht-degree: 100%
 
 ![](../assets/uc-collection-heterogeneous.png)
 
-異種混在タイプの例：
+異種タイプの例：
 
 ```
 {

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: イベントについて
 description: イベントについて学ぶ
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '464'
+source-wordcount: '465'
 ht-degree: 100%
 ---
 # 一般原則 {#concept_gfj_fqt_52b}
@@ -54,10 +55,10 @@ ht-degree: 100%
 
   >[!CAUTION]
   >
-  >キャップルールは、ルールベースのイベントに対して定義します。 ジャーニーが処理できる対象イベントの数を、特定の組織（ORG）で 1 秒あたり 5,000 個に制限します。 これは Journey Orchestration の SLA に対応しています。 この[ページ](https://helpx.adobe.com/jp/legal/product-descriptions/journey-orchestration.html)を参照してください。
+  >キャップルールは、ルールベースのイベントに対して定義されています。 ジャーニーが処理できる対象イベントの数を、特定の組織（ORG）で 1 秒あたり 5,000 個に制限します。 これは Journey Orchestration の SLA に対応しています。 この[ページ](https://helpx.adobe.com/jp/legal/product-descriptions/journey-orchestration.html)を参照してください。
 
 * **システム生成**&#x200B;イベント：このイベントでは eventID が必要です。 eventID フィールドは、イベントの作成時に自動的に生成されます。 イベントをプッシュするシステムでは、ID を生成せずに、ペイロードプレビューにある ID を渡す必要があります。
 
-Journey Orchestrationでは、イベントを Adobe Experience Platform にストリーミングまたはバッチ処理する必要があります。 このデータは、必ずしもリアルタイムプロファイルに移動する必要はありません。 イベントを別のジャーニーでセグメント化や参照に使用する場合は、プロファイルのデータセットを有効にすることをお勧めします。
+Journey Orchestration では、イベントを Adobe Experience Platform にストリーミングまたはバッチ処理する必要があります。 このデータは、必ずしもリアルタイムのプロファイルに移動する必要はありません。 イベントを別のジャーニーでセグメント化や参照に使用する場合は、プロファイルのデータセットを有効にすることをお勧めします。
 
 イベントの作成方法については、この[ページ](../event/about-creating.md)を参照してください。

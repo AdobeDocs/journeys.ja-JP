@@ -7,9 +7,10 @@ exl-id: 717a927a-4357-4058-a626-1b69f4bb46bc
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="レガシー" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '449'
+source-wordcount: '450'
 ht-degree: 100%
 ---
 # Campaign v7 または v8 を使用したメッセージの送信 {#campaign-classic-use-case}
@@ -38,7 +39,7 @@ Campaign インスタンスをこの統合用にプロビジョニングする�
 
 1. Campaign コントロールインスタンスにログインします。
 
-1. **管理**／**プラットフォーム**／**列挙**&#x200B;で、**イベントタイプ**（eventType）列挙を選択します。 新しいイベントタイプ（この例では「journey-event」）を作成します。 後で JSON ファイルを書き込む際には、イベントタイプの内部名を使用する必要があります。
+1. **管理**／**プラットフォーム**／**列挙**&#x200B;で、**イベントタイプ**（eventType）列挙を選択します。 新しいイベントタイプ（この例では「journey-event」）を作成します。 後で JSON ファイルを作成する際には、イベントタイプの内部名を使用する必要があります。
 
    ![](../assets/accintegration-uc-1.png)
 

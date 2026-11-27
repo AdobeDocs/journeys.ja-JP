@@ -2,17 +2,16 @@
 product: adobe campaign
 title: journeyStep イベントのアクション実行フィールド
 description: journeyStep イベントのアクション実行フィールド
+badge: label="レガシー" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 9af66037-63d7-41a8-86d1-b03c655dfb82
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '376'
 ht-degree: 100%
-
 ---
-
 # journeyStep イベントのアクション実行フィールド {#sharing-execution-fields}
 
 
@@ -24,7 +23,7 @@ ht-degree: 100%
 >_このドキュメントは、Journey Optimizer に置き換えられた従来の Journey Orchestration 資料を参照しています。 Journey Orchestration または Journey Optimizer へのアクセスについてご質問がある場合は、アカウントチームにお問い合わせください。_
 
 
-この Mixin は、journeyStepEvent と journeyStepProfileEvent が共有します。
+この Mixin は、journeyStepEvent と journeyStepProfileEvent で共有されます。
 
 処理が必要なアクションがステップにある場合、これらのフィールドはイベントペイロードに追加されます。
 
@@ -54,7 +53,7 @@ ht-degree: 100%
 
 ## actionExecutionTime
 
-現在のアクションを実行するのに費やした時間（ミリ秒）。
+現在のアクションの実行にかかった時間（ミリ秒）。
 
 型：long
 
@@ -81,7 +80,7 @@ ht-degree: 100%
 タイムアウトは、次の 2 つの場合に発生する可能性があります。
 
 * アクションの実行を最初に試行したとき。 この場合、実行は完了せず、基になるエラーはありません。
-* 再試行時。この場合、actionExecOrigError/actionExecOrigErrorCode は、再試行前に試行したときのエラーを示します。
+* 再試行時。この場合、actionExecOrigError/actionExecOrigErrorCode は、再試行前の試行で発生したエラーを示します。
 
 たとえば、メールが送信され、最初の試行時に HTTP 500 エラーが返されます。 フェッチを再試行しますが、2 回の試行のデュレーションがタイムアウトを超えます。 次に、アクションの実行にタイムアウトのタグが付けられます。 アクション部分は次のようになります。
 
