@@ -3,11 +3,8 @@ product: adobe campaign
 title: ジャーニーデザイナーの使用
 description: ジャーニーデザイナーの使用について詳しく見る
 badge: label="レガシー" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2f001e42-46dd-48aa-b3dd-23bfdf97e1c7
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '1527'
 ht-degree: 69%
