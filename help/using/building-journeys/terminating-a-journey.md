@@ -26,7 +26,7 @@ ht-degree: 91%
 >
 >クローズしたジャーニーや停止したジャーニーは再開できません。
 >
->ジャーニー終了の概念については、この[ セクション ](../building-journeys/journey.md#ending_a_journey)で説明します。
+>ジャーニー終了の概念については、この[&#x200B; セクション &#x200B;](../building-journeys/journey.md#ending_a_journey)で説明します。
 
 ## ジャーニーのクローズ
 
